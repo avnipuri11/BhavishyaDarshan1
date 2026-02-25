@@ -12,7 +12,8 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { ImageWithFallback } from "./components/figma/ImageWithFallback";
-const pramodImage = new URL("./sir.jpeg", import.meta.url).href;
+const pramodImage = new URL("./sir1.jpeg", import.meta.url).href;
+const satishImage = new URL("./satish.jpeg", import.meta.url).href;
 import "../styles/fonts.css";
 
 // Replace this with your actual Google Form URL
@@ -97,16 +98,17 @@ export default function App() {
                       alone.
                     </p>
 
-                    {/* Dr. Pramod Bhargav Section */}
-                    <div className="flex flex-col items-center justify-center mt-6 mb-10">
-                      <div className="relative mb-4 h-24 w-24 overflow-hidden rounded-full border-2 border-[#F5C77A]/50 shadow-[0_0_20px_rgba(245,199,122,0.3)]">
-                        <ImageWithFallback
-                          src={pramodImage}
-                          alt="Dr. Pramod Bhargav"
-                          className="h-full w-full object-cover"
-                        />
-                      </div>
-                      <div className="text-center">
+                    {/* Founders Section */}
+                    <div className="flex flex-col md:flex-row items-center justify-center gap-12 mt-6 mb-10">
+                      {/* Dr. Pramod Bhargav */}
+                      <div className="flex flex-col items-center text-center">
+                        <div className="relative mb-4 h-24 w-24 overflow-hidden rounded-full border-2 border-[#F5C77A]/50 shadow-[0_0_20px_rgba(245,199,122,0.3)]">
+                          <ImageWithFallback
+                            src={pramodImage}
+                            alt="Dr. Pramod Bhargav"
+                            className="h-full w-full object-cover"
+                          />
+                        </div>
                         <p className="font-serif text-xl italic text-white">
                           "The stars don't compel, they incline."
                         </p>
@@ -115,6 +117,33 @@ export default function App() {
                         </div>
                         <div className="text-xs text-indigo-300 uppercase tracking-widest mt-1">
                           Founder & Astrologer
+                        </div>
+                        <div className="mt-3 text-sm text-indigo-200">
+                          Contact: +91-94636 44488 <br />
+                        </div>
+                      </div>
+
+                      {/* Satish Billa */}
+                      <div className="flex flex-col items-center text-center">
+                        <div className="relative mb-4 h-24 w-24 overflow-hidden rounded-full border-2 border-[#F5C77A]/50 shadow-[0_0_20px_rgba(245,199,122,0.3)]">
+                          <ImageWithFallback
+                            src={satishImage}
+                            alt="Satish Billa"
+                            className="h-full w-full object-cover"
+                          />
+                        </div>
+                        <p className="font-serif text-xl italic text-white">
+                          "Empowering lives through clarity and cosmic
+                          direction."
+                        </p>
+                        <div className="mt-2 text-[#F5C77A] font-medium tracking-wide">
+                          — Satish Billa
+                        </div>
+                        <div className="text-xs text-indigo-300 uppercase tracking-widest mt-1">
+                          Co‑Founder
+                        </div>
+                        <div className="mt-3 text-sm text-indigo-200">
+                          Contact: +91-9872315252 <br />
                         </div>
                       </div>
                     </div>
@@ -357,7 +386,7 @@ export default function App() {
               <h4 className="mb-4 font-bold text-white">Follow Us</h4>
               <div className="flex space-x-4">
                 <a
-                  href="#"
+                  href="https://www.instagram.com/darshan_bhavishya?igsh=MW5leW1kOHhnZDR0Yw=="
                   className="rounded-full bg-zinc-800 p-2 text-zinc-400 hover:bg-[#F5C77A] hover:text-[#2d1b4e] transition-colors"
                 >
                   <Instagram className="h-5 w-5" />

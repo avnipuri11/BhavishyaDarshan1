@@ -31,8 +31,8 @@ export const ContactUs: FC = () => {
               </h2>
 
               <p className="mb-12 text-lg leading-relaxed text-indigo-200/80 md:text-xl">
-                Reach out to Dr. Pramod Bhargav for personalized astrological
-                consultations and cosmic guidance.
+                Reach out to Dr. Pramod Bhargav or Mr. Satish Billa for
+                personalized astrological consultations and cosmic guidance.
               </p>
 
               {/* Contact Information */}
@@ -56,7 +56,7 @@ export const ContactUs: FC = () => {
                       href="tel:+919463644488"
                       className="text-xl text-white hover:text-[#F5C77A] transition-colors"
                     >
-                      +91 94636 44488
+                      +91 94636 44488 / +91 9872315252
                     </a>
                   </div>
                 </motion.div>
